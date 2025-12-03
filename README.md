@@ -1,4 +1,4 @@
-````markdown
+
 # MyAirbnb – Full-Stack Booking App (Node + React + MySQL)
 
 A mini **Airbnb-style booking application** built as a full-stack project using:
@@ -171,9 +171,8 @@ myairbnb-node-react/
       │   ├── App.jsx
       │   └── config.js
       └── main.jsx / index.html
-````
 
----
+
 
 ##  Backend – Key Parts
 
@@ -222,7 +221,7 @@ function createErrorResult(error) {
 module.exports = { createResult, createSuccessResult, createErrorResult }
 ```
 
-### 🛡 Authorization Middleware (JWT)
+###  Authorization Middleware (JWT)
 
 ```js
 // server/routes/authorization.js
@@ -274,7 +273,7 @@ router.get('/', (req, res) => {
 })
 ```
 
-### 🖼 File Uploads
+###  File Uploads
 
 * Multer is used in `property` and `category` routes to upload images.
 * Uploaded files are stored in `server/uploads/`.
